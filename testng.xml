@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="SeleniumSuite" parallel="tests" thread-count="3">
+
+    <test name="InputFormTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="selenium101.selenium101.inputFormTest"/>
+        </classes>
+    </test>
+
+    <test name="SimpleFormTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="selenium101.selenium101.SimpleFormTest"/>
+        </classes>
+    </test>
+
+    <test name="SliderTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="selenium101.selenium101.slidersTest"/>
+        </classes>
+    </test>
+
+</suite>
